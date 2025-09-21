@@ -1,0 +1,183 @@
+{
+  "PlayerData": [
+    {
+      "ID": 1,
+      "Forename": "Marc-André",
+      "Surname": "ter Stegen",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-1.jpg"
+    },
+    {
+      "ID": 2,
+      "Forename": "Joan",
+      "Surname": "García",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-13.jpg"
+    },
+    {
+      "ID": 3,
+      "Forename": "Wojciech",
+      "Surname": "Szczęsny",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-25.jpg"
+    },
+    {
+      "ID": 4,
+      "Forename": "Diego",
+      "Surname": "Kochen",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-31.jpg"
+    },
+    {
+      "ID": 5,
+      "Forename": "Alejandro",
+      "Surname": "Balde",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-3.jpg"
+    },
+    {
+      "ID": 6,
+      "Forename": "Ronald",
+      "Surname": "Araujo",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-4.jpg"
+    },
+    {
+      "ID": 7,
+      "Forename": "Pau",
+      "Surname": "Cubarsí",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-5.jpg"
+    },
+    {
+      "ID": 8,
+      "Forename": "Andreas",
+      "Surname": "Christensen",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-15.jpg"
+    },
+    {
+      "ID": 9,
+      "Forename": "Jules",
+      "Surname": "Koundé",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-23.jpg"
+    },
+    {
+      "ID": 10,
+      "Forename": "Eric",
+      "Surname": "García",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-24.jpg"
+    },
+    {
+      "ID": 11,
+      "Forename": "Jofre",
+      "Surname": "Torrents",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-23.jpg"
+    },
+    {
+      "ID": 12,
+      "Forename": "Marc",
+      "Surname": "Bernal",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-22.jpg"
+    },
+    {
+      "ID": 13,
+      "Forename": "Marc",
+      "Surname": "Casadó",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-17.jpg"
+    },
+    {
+      "ID": 14,
+      "Forename": "Pedri",
+      "Surname": "González",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-8.jpg"
+    },
+    {
+      "ID": 15,
+      "Forename": "Fermín",
+      "Surname": "López",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-16.jpg"
+    },
+    {
+      "ID": 16,
+      "Forename": "Dani",
+      "Surname": "Olmo",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-20.jpg"
+    },
+    {
+      "ID": 17,
+      "Forename": "Frenkie",
+      "Surname": "de Jong",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-21.jpg"
+    },
+    {
+      "ID": 18,
+      "Forename": "Lamine",
+      "Surname": "Yamal",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-10.jpg"
+    },
+    {
+      "ID": 19,
+      "Forename": "Raphinha",
+      "Surname": "Raphinha",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-11.jpg"
+    },
+    {
+      "ID": 20,
+      "Forename": "Ferran",
+      "Surname": "Torres",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-7.jpg"
+    },
+    {
+      "ID": 21,
+      "Forename": "Marcus",
+      "Surname": "Rashford",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-14.jpg"
+    },
+    {
+      "ID": 22,
+      "Forename": "Robert",
+      "Surname": "Lewandowski",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-9.jpg"
+    },
+    {
+      "ID": 23,
+      "Forename": "Roony",
+      "Surname": "Bardghji",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-28.jpg"
+    },
+    {
+      "ID": 24,
+      "Forename": "Toni",
+      "Surname": "Fernández",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-29.jpg"
+    },
+    {
+      "ID": 25,
+      "Forename": "Clara",
+      "Surname": "Serrajordi",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-16.jpg"
+    }
+  ],
+  "ClubData": [
+    {
+      "ID": 1,
+      "Name": "FC Barcelona",
+      "ShortName": "FCB",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/2025-26-First-Team-Squad-Logo.jpg"
+    }
+  ],
+  "LeagueData": [
+    {
+      "ID": 1,
+      "Name": "La Liga",
+      "ImageURL": "https://www.edigitalagency.com.au/logos/wp-content/uploads/2023/03/La-Liga-Logo-Red-Horizontal-PNG.png"
+    }
+  ],
+  "CupData": [
+    {
+      "ID": 1,
+      "Name": "Copa del Rey",
+      "ImageURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Copa_Del_Rey_Official_Logo.png/800px-Copa_Del_Rey_Official_Logo.png"
+    }
+  ],
+  "StadiumData": [
+    {
+      "ID": 1,
+      "Name": "Spotify Camp Nou",
+      "ImageURL": "https://www.fcbarcelona.com/photo-resources/2025/09/06/Spotify-Camp-Nou.jpg"
+    }
+  ]
+}
